@@ -42,6 +42,28 @@ forecasts on 24 shares of Moscow Exchange.
 process on an earthquake catalogue: four models of event times, scored on 12 years they have not seen. The
 same model describes orders, defaults and insurance claims.
 
+## Time series and limited dependent variables
+
+Four projects of December 2026. Each one asks whether a model survives data it has not seen, and three of
+the four answers are "less than hoped".
+
+**[yield-curve](https://github.com/verp19/yield-curve)** - can the Russian government yield curve be
+forecast better than "tomorrow equals today"? Dynamic Nelson-Siegel with a Kalman filter against a random
+walk on 2018-2026: the random walk wins at every horizon, and the slope of the curve follows the stance of
+the central bank.
+
+**[load-forecast](https://github.com/verp19/load-forecast)** - day-ahead hourly electricity load for Germany
+and its four zones. A calendar regression halves the error of the week-ago forecast, reconciling the
+hierarchy adds almost nothing, and conformal intervals keep their 90% except in one zone and on holidays.
+
+**[censored-demand](https://github.com/verp19/censored-demand)** - when a match sells out, attendance shows
+the seats, not the demand. Tobit and CLAD on 9,000 matches recover hidden demand under an artificial cap and
+fail for clubs that are always full, as the stadium moves of West Ham and Tottenham show.
+
+**[bank-failures](https://github.com/verp19/bank-failures)** - do a bank's monthly reports warn that its
+licence will be revoked? On 963 Russian banks reported capital alone warns of nothing, nine ratios triple
+the hit rate of a random watch list, and five revocations out of six still come unannounced.
+
 ## Skills
 
 - **Languages** - Python, SQL, some JavaScript for dashboards
