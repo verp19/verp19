@@ -17,7 +17,7 @@ retail, subscriptions.
 
 **[registry-matching](https://github.com/verp19/registry-matching)** (July-December 2026) - linking two
 versions of a public register that has no stable IDs: address parsing, matching by levels and two
-independent checks of the links.
+checks of the links.
 
 **[space-progression-index](https://github.com/verp19/space-progression-index)** (July 2026) - a passing
 metric of my own on StatsBomb 360 data: how much space a pass gains. It describes single passes and team
